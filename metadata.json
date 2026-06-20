@@ -1,0 +1,9 @@
+{
+  "name": "Controle de Frequência de Plantão",
+  "description": "Aplicativo para controle de presença de corretores através de QR Code, geolocalização e sorteio automático diário.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
